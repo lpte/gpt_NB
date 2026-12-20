@@ -1,5 +1,3 @@
-ChatGPT Plus / Pro 订阅充值，24 小时自助下单。
-
 ## 套餐价格
 
 | 套餐 | 价格（元） |
@@ -75,7 +73,7 @@ ChatGPT Plus / Pro 订阅充值，24 小时自助下单。
 
 ## 网站预览
 
-<img width="1366" height="530" alt="34b38" src="https://github.com/user-attachments/assets/db42c7dd-6dee-49c1-9638-a5404a43a5bf" />(https://prodclub.ai/r/CTDYY5)
+[![网站预览](https://github.com/user-attachments/assets/889434eb-7efe-4c20-832b-307852d5c9f3)](https://prodclub.ai/r/G8T4RH)
 
 ## 客服联系
 
